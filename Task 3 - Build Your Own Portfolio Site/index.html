@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Srivaatsava - Student Portfolio showcasing projects, skills, and learning journey">
+  <meta name="keywords" content="portfolio, developer, web development, full stack">
+  <meta name="author" content="Akula Srivaatsava">
+  <title>Akula Srivaatsava | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar__container">
+      <a href="#hero" class="navbar__logo">SV<span>.</span></a>
+      <button class="navbar__toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="navbar__menu" id="navMenu">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">
+        <i class="fas fa-moon"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero__bg"></div>
+    <div class="hero__content" data-aos="fade-up">
+      <p class="hero__greeting">Hello, I'm</p>
+      <h1 class="hero__name">Akula Srivaatsava</h1>
+      <p class="hero__title"><span id="typedText"></span><span class="cursor">|</span></p>
+      <p class="hero__description">A passionate student learning to build beautiful, responsive web experiences with modern technologies.</p>
+      <div class="hero__cta">
+        <a href="#projects" class="btn btn--primary">View Projects</a>
+        <a href="#contact" class="btn btn--outline">Get In Touch</a>
+        <a href="resume.pdf" class="btn btn--outline" download>
+          <i class="fas fa-download"></i> Resume
+        </a>
+      </div>
+      <div class="hero__social">
+        <a href="https://www.linkedin.com/in/srivaatsava-akula-447561367/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="mailto:srivaatsavaakula6586@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        <a href="tel:+917095699976" aria-label="Phone"><i class="fas fa-phone"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section__title" data-aos="fade-up">About Me</h2>
+      <div class="about__grid">
+        <div class="about__image" data-aos="fade-right">
+          <div class="about__avatar">
+            <img src="assets/profile.png" alt="Akula Srivaatsava">
+          </div>
+        </div>
+        <div class="about__content" data-aos="fade-left">
+          <p>I'm Akula Srivaatsava, a B.Tech student at Lakireddy Bali Reddy College of Engineering with a strong interest in web development and software engineering. I enjoy turning ideas into real projects through HTML, CSS, JavaScript, and other modern tools.</p>
+          <p>I'm currently focused on building my skills through coursework, personal projects, and hands-on practice. I'm eager to learn, grow, and take on new challenges.</p>
+          <div class="about__stats">
+            <div class="stat">
+              <span class="stat__number">4</span>
+              <span class="stat__label">Projects Built</span>
+            </div>
+            <div class="stat">
+              <span class="stat__number">6+</span>
+              <span class="stat__label">Technologies</span>
+            </div>
+            <div class="stat">
+              <span class="stat__number">Student</span>
+              <span class="stat__label">Currently Learning</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section class="section section--alt" id="education">
+    <div class="container">
+      <h2 class="section__title" data-aos="fade-up">Education</h2>
+      <div class="timeline">
+        <div class="timeline__item" data-aos="fade-up">
+          <div class="timeline__dot"></div>
+          <div class="timeline__content">
+            <span class="timeline__date">Aug 2024 – May 2028</span>
+            <h3>Bachelor of Technology (B.Tech)</h3>
+            <p class="timeline__company">Lakireddy Bali Reddy College of Engineering (Autonomous)</p>
+            <p>Operations Research — Currently pursuing my undergraduate degree with a focus on problem-solving, analytics, and technology.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="section" id="skills">
+    <div class="container">
+      <h2 class="section__title" data-aos="fade-up">Skills</h2>
+      <div class="skills__grid">
+        <div class="skill-card" data-aos="zoom-in" data-aos-delay="100">
+          <i class="fab fa-html5"></i>
+          <h3>HTML5</h3>
+          <div class="skill-bar"><div class="skill-bar__fill" style="width: 95%"></div></div>
+        </div>
+        <div class="skill-card" data-aos="zoom-in" data-aos-delay="150">
+          <i class="fab fa-css3-alt"></i>
+          <h3>CSS3</h3>
+          <div class="skill-bar"><div class="skill-bar__fill" style="width: 90%"></div></div>
+        </div>
+        <div class="skill-card" data-aos="zoom-in" data-aos-delay="200">
+          <i class="fab fa-js"></i>
+          <h3>JavaScript</h3>
+          <div class="skill-bar"><div class="skill-bar__fill" style="width: 88%"></div></div>
+        </div>
+        <div class="skill-card" data-aos="zoom-in" data-aos-delay="250">
+          <i class="fab fa-react"></i>
+          <h3>React</h3>
+          <div class="skill-bar"><div class="skill-bar__fill" style="width: 85%"></div></div>
+        </div>
+        <div class="skill-card" data-aos="zoom-in" data-aos-delay="300">
+          <i class="fab fa-node-js"></i>
+          <h3>Node.js</h3>
+          <div class="skill-bar"><div class="skill-bar__fill" style="width: 80%"></div></div>
+        </div>
+        <div class="skill-card" data-aos="zoom-in" data-aos-delay="350">
+          <i class="fas fa-database"></i>
+          <h3>SQL / MySQL</h3>
+          <div class="skill-bar"><div class="skill-bar__fill" style="width: 78%"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section section--alt" id="projects">
+    <div class="container">
+      <h2 class="section__title" data-aos="fade-up">Projects</h2>
+      <div class="projects__grid">
+        <article class="project-card" data-aos="fade-up">
+          <div class="project-card__image project-card__image--collage">
+            <div class="project-card__collage">
+              <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&q=80" alt="Mountain Vista" loading="lazy">
+              <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=400&q=80" alt="Circuit Board" loading="lazy">
+              <img src="https://images.unsplash.com/photo-1530595467537-0b5996c41f2d?w=400&q=80" alt="Arctic Wolf" loading="lazy">
+              <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=400&q=80" alt="City Explorer" loading="lazy">
+              <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400&q=80" alt="Forest Path" loading="lazy">
+              <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=400&q=80" alt="Team Coding" loading="lazy">
+              <img src="https://images.unsplash.com/photo-1564349683136-77e08dba1ef7?w=400&q=80" alt="Giant Panda" loading="lazy">
+              <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=400&q=80" alt="Road Trip" loading="lazy">
+              <img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=400&q=80" alt="Aerial Lake" loading="lazy">
+              <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=400&q=80" alt="Robot Assistant" loading="lazy">
+              <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?w=400&q=80" alt="Lion Portrait" loading="lazy">
+              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=400&q=80" alt="Tropical Beach" loading="lazy">
+            </div>
+            <div class="project-card__overlay">
+              <a href="../Task 1 - Image_gallery/index.html" class="project-card__link" aria-label="View Image Gallery" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <div class="project-card__content">
+            <h3>Image Gallery</h3>
+            <p>Responsive gallery with category filters, lightbox modal, lazy loading, and keyboard navigation.</p>
+            <div class="project-card__tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-card__image project-card__image--screenshot">
+            <img src="assets/calculator.png" alt="Calculator project preview" loading="lazy">
+            <div class="project-card__overlay">
+              <a href="../Task 2 - Build a Calculator/index.html" class="project-card__link" aria-label="View Calculator" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <div class="project-card__content">
+            <h3>Calculator</h3>
+            <p>Modern calculator with arithmetic operations, keyboard support, and a clean glassmorphism UI.</p>
+            <div class="project-card__tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="project-card__image">
+            <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=600&q=80" alt="Music Player project" loading="lazy">
+            <div class="project-card__overlay">
+              <a href="../Task 4 - Music Player using JavaScript/index.html" class="project-card__link" aria-label="View Music Player" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <div class="project-card__content">
+            <h3>Music Player</h3>
+            <p>Feature-rich music player with playlist, shuffle, repeat, volume control, and keyboard shortcuts.</p>
+            <div class="project-card__tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="project-card__image project-card__image--profile">
+            <img src="assets/profile.png" alt="Portfolio website project preview" loading="lazy">
+            <div class="project-card__overlay">
+              <a href="#hero" class="project-card__link" aria-label="View Portfolio"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <div class="project-card__content">
+            <h3>Portfolio Website</h3>
+            <p>Personal portfolio with dark/light mode, smooth scrolling, animations, and contact form validation.</p>
+            <div class="project-card__tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications Section -->
+  <section class="section" id="certifications">
+    <div class="container">
+      <h2 class="section__title" data-aos="fade-up">Certifications</h2>
+      <div class="certifications__grid certifications__grid--single">
+        <article class="cert-card cert-card--featured" data-aos="fade-up">
+          <div class="cert-card__image-wrap">
+            <img src="assets/sql-certificate.png" alt="Scaler Topics SQL for Beginners Certificate" class="cert-card__image" loading="lazy">
+          </div>
+          <div class="cert-card__body">
+            <span class="cert-card__badge"><i class="fas fa-award"></i> Certificate of Excellence</span>
+            <h3>SQL for Beginners: Learn SQL using MySQL and Database Design</h3>
+            <p>Scaler Topics — Completed 48 video tutorials, 5 modules, and 5 challenges covering MySQL and database design fundamentals.</p>
+            <span class="cert-card__date">Issued: 14 April 2026</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section section--alt" id="contact">
+    <div class="container">
+      <h2 class="section__title" data-aos="fade-up">Get In Touch</h2>
+      <div class="contact__grid">
+        <div class="contact__info" data-aos="fade-right">
+          <p>I'm always open to connecting about projects, internships, learning opportunities, or collaboration.</p>
+          <div class="contact__details">
+            <div class="contact__item">
+              <i class="fas fa-envelope"></i>
+              <a href="mailto:srivaatsavaakula6586@gmail.com">srivaatsavaakula6586@gmail.com</a>
+            </div>
+            <div class="contact__item">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>Andhra Pradesh, India</span>
+            </div>
+            <div class="contact__item">
+              <i class="fas fa-phone"></i>
+              <a href="tel:+917095699976">+91 70956 99976</a>
+            </div>
+            <div class="contact__item">
+              <i class="fab fa-linkedin-in"></i>
+              <a href="https://www.linkedin.com/in/srivaatsava-akula-447561367/" target="_blank" rel="noopener">LinkedIn Profile</a>
+            </div>
+          </div>
+        </div>
+        <form class="contact__form" id="contactForm" data-aos="fade-left" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required placeholder="Your name">
+            <span class="form-error" id="nameError"></span>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required placeholder="your@email.com">
+            <span class="form-error" id="emailError"></span>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required placeholder="Your message..."></textarea>
+            <span class="form-error" id="messageError"></span>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+          <p class="form-success" id="formSuccess" hidden>Message sent successfully!</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Akula Srivaatsava. Built with passion.</p>
+      <div class="footer__social">
+        <a href="https://www.linkedin.com/in/srivaatsava-akula-447561367/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="mailto:srivaatsavaakula6586@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        <a href="tel:+917095699976" aria-label="Phone"><i class="fas fa-phone"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

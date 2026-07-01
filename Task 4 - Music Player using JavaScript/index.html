@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Modern music player with playlist, shuffle, and repeat modes">
+  <title>Music Player</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <div class="background-gradient"></div>
+
+  <main class="player" aria-label="Music player">
+    <!-- Album Artwork -->
+    <div class="player__artwork">
+      <img id="albumArt" src="" alt="Album artwork">
+      <div class="player__artwork-glow"></div>
+    </div>
+
+    <!-- Song Info -->
+    <div class="player__info">
+      <h2 class="player__title" id="songTitle">Select a song</h2>
+      <p class="player__artist" id="songArtist">—</p>
+    </div>
+
+    <!-- Progress Bar -->
+    <div class="player__progress">
+      <span class="player__time" id="currentTime">0:00</span>
+      <div class="progress-bar" id="progressBar" role="slider" aria-label="Seek" aria-valuemin="0" aria-valuemax="100" tabindex="0">
+        <div class="progress-bar__fill" id="progressFill"></div>
+        <div class="progress-bar__thumb" id="progressThumb"></div>
+      </div>
+      <span class="player__time" id="totalDuration">0:00</span>
+    </div>
+
+    <!-- Controls -->
+    <div class="player__controls">
+      <button class="control-btn" id="shuffleBtn" aria-label="Shuffle" title="Shuffle (S)">
+        <i class="fas fa-shuffle"></i>
+      </button>
+      <button class="control-btn control-btn--lg" id="prevBtn" aria-label="Previous" title="Previous (←)">
+        <i class="fas fa-backward-step"></i>
+      </button>
+      <button class="control-btn control-btn--play" id="playBtn" aria-label="Play" title="Play/Pause (Space)">
+        <i class="fas fa-play" id="playIcon"></i>
+      </button>
+      <button class="control-btn control-btn--lg" id="nextBtn" aria-label="Next" title="Next (→)">
+        <i class="fas fa-forward-step"></i>
+      </button>
+      <button class="control-btn" id="repeatBtn" aria-label="Repeat" title="Repeat (R)">
+        <i class="fas fa-repeat"></i>
+      </button>
+    </div>
+
+    <!-- Volume -->
+    <div class="player__volume">
+      <button class="control-btn" id="muteBtn" aria-label="Mute" title="Mute (M)">
+        <i class="fas fa-volume-high" id="volumeIcon"></i>
+      </button>
+      <div class="volume-slider" id="volumeSlider" role="slider" aria-label="Volume" aria-valuemin="0" aria-valuemax="100" tabindex="0">
+        <div class="volume-slider__fill" id="volumeFill"></div>
+        <div class="volume-slider__thumb" id="volumeThumb"></div>
+      </div>
+    </div>
+
+    <!-- Playlist Toggle -->
+    <button class="playlist-toggle" id="playlistToggle" aria-label="Toggle playlist">
+      <i class="fas fa-list"></i> Playlist
+    </button>
+
+    <!-- Playlist Panel -->
+    <aside class="playlist" id="playlist" aria-label="Song playlist">
+      <div class="playlist__header">
+        <h3>Playlist</h3>
+        <span class="playlist__count" id="playlistCount">0 songs</span>
+      </div>
+      <ul class="playlist__list" id="playlistList"></ul>
+    </aside>
+  </main>
+
+  <audio id="audio" preload="metadata"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
